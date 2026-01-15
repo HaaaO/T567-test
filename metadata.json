@@ -1,0 +1,5 @@
+{
+  "name": "Co-Lab Course Architect",
+  "description": "A Human-in-the-Loop AI demonstration for collaborative course plan development using Gemini.",
+  "requestFramePermissions": []
+}
